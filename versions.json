@@ -20,6 +20,7 @@
 	"dmm_test": "A.00.03",
 	"dmm_read": "A.00.04",
     "MR6000_gui": "A.00.01",
-	"signal generator": "A.00.05"
+	"signal generator": "A.00.05",
+	"step attenuator": "A.00.00"
   }
 }
